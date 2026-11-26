@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tally Counter Example — How Tally Marks Count in Groups of Five | TouchCounter</title>
+<meta name="description" content="A tally counter example shows how tally marks turn a long count into small, readable groups. Four straight marks, then a fifth diagonal line across them — ">
+<link rel="canonical" href="https://www.touchcounter.com/tally-mark-counter/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tally Counter Example — How Tally Marks Count in Groups of Five | TouchCounter">
+<meta property="og:description" content="A tally counter example shows how tally marks turn a long count into small, readable groups. Four straight marks, then a fifth diagonal line across them — ">
+<meta property="og:url" content="https://www.touchcounter.com/tally-mark-counter/">
+<meta property="og:site_name" content="TouchCounter">
+<style>
+
+:root{--bg:#f8f3e7;--surface:#fffdf5;--ink:#3f2d1e;--muted:#8a6d4b;--accent:#92400e;--accent2:#b45309;--onacc:#ffffff;--hero:#f3e9d2;--hink:#3f2d1e;--hmuted:#8a6d4b;--border:1px solid #e0d3b3;--radius:6px;--head:Georgia,'Times New Roman',serif;--body:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.7;font-size:17px}
+h1,h2,h3{line-height:1.25;color:var(--ink);font-family:var(--head)}
+a{color:var(--accent)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1020px;margin:0 auto}
+.logo{font-weight:800;font-size:22px;font-family:var(--head)}.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:6px;flex-wrap:wrap}
+.navlinks button{border:0;background:transparent;font:inherit;font-weight:700;color:var(--muted);padding:8px 12px;border-radius:999px;cursor:pointer}
+.navlinks button:hover{color:var(--ink);background:var(--bg)}
+.hero{padding:60px 22px 46px;background:var(--hero);color:var(--hink)}
+.hero.center{text-align:center}
+.hero h1{color:var(--hink);font-size:clamp(32px,5.5vw,54px);margin:18px auto;max-width:820px}
+.hero p{color:var(--hmuted);max-width:760px;margin:0 auto 12px}
+.hero.center p{margin-left:auto;margin-right:auto}
+.eyebrow{display:inline-block;background:rgba(127,127,127,.16);border:1px solid currentColor;color:var(--hink);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12px;padding:7px 15px;border-radius:999px;opacity:.9}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;max-width:1020px;margin:0 auto}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.navlinks{display:none}}
+.cta{display:inline-block;background:var(--accent);color:var(--onacc)!important;text-decoration:none;font-weight:800;padding:14px 28px;border-radius:var(--radius);margin-top:14px}
+section{padding:52px 0}
+section.alt{background:var(--surface)}
+h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:14px;text-align:center}
+.sub{text-align:center;max-width:720px;margin:0 auto 26px;color:var(--muted)}
+p{margin-bottom:14px}
+.demo{max-width:560px;margin:0 auto;background:var(--surface);color:var(--ink);border:var(--border);border-radius:var(--radius);padding:34px 26px;text-align:center}
+.hero .demo{margin:0}
+.demo-display{font-size:84px;font-weight:800;line-height:1;color:var(--accent)}
+.demo-label{color:var(--muted);margin:6px 0 18px}
+.demo-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.demo-btns button{border:0;border-radius:999px;padding:14px 26px;font:inherit;font-weight:800;cursor:pointer}
+.btn-plus{background:var(--accent);color:var(--onacc)}
+.btn-minus{background:var(--ink);color:var(--bg)}
+.demo-actions{margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.demo-actions button{border:var(--border);background:transparent;color:var(--muted);border-radius:999px;padding:10px 20px;font:inherit;font-weight:700;cursor:pointer}
+.demo-stats{display:flex;gap:18px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.demo-stats div{text-align:center}.demo-stats b{display:block;font-size:26px;color:var(--accent)}.demo-stats span{font-size:13px;color:var(--muted)}
+.demo.glow{box-shadow:0 0 34px rgba(0,0,0,.35)}
+.demo.ring{border-radius:50%;aspect-ratio:1;max-width:470px;display:flex;flex-direction:column;justify-content:center;border-width:5px}
+.demo.ring .demo-display{font-size:64px}
+.demo.flat{box-shadow:none}
+.cards{display:grid;gap:18px}
+.cards.grid2{grid-template-columns:repeat(2,1fr)}
+.cards.grid3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.cards.grid2,.cards.grid3{grid-template-columns:1fr}}
+.cards.list{grid-template-columns:1fr}
+.cards.list .card{border-left:5px solid var(--accent)}
+.card{background:var(--surface);border:var(--border);border-radius:var(--radius);padding:24px}
+.card h3{font-size:20px;margin-bottom:8px}
+.steps{max-width:780px;margin:0 auto}
+.step{display:flex;gap:16px;background:var(--surface);border:var(--border);border-radius:var(--radius);padding:18px 20px;margin-bottom:12px}
+.step b.num{flex:0 0 42px;height:42px;border-radius:50%;background:var(--accent);color:var(--onacc);display:flex;align-items:center;justify-content:center;font-size:19px}
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:700px){.tips{grid-template-columns:1fr}}
+.tip{background:var(--surface);border:var(--border);border-radius:var(--radius);padding:18px}
+.tip strong{color:var(--accent)}
+.faq{max-width:780px;margin:0 auto}
+.faq-item{background:var(--surface);border:var(--border);border-radius:var(--radius);margin-bottom:10px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;font-size:16px;padding:16px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--ink)}
+.faq-q span:last-child{color:var(--accent);font-size:20px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 18px 16px;color:var(--muted)}
+.faq-item.open .faq-a{max-height:300px}
+.closing{text-align:center;background:var(--hero);color:var(--hink);border-radius:var(--radius);padding:46px 26px}
+.closing h2{color:var(--hink)}.closing p{color:var(--hmuted);max-width:680px;margin:0 auto}
+footer{text-align:center;padding:28px 22px;color:var(--muted);font-size:14px}
+
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}} .card,.step,.tip{animation:fadeup .5s ease both} .card{border-style:dashed} .hero{border-bottom:3px double #92400e} .demo{border:3px double #92400e}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">Touch<span>Counter</span></div><nav class="navlinks" aria-label="Main navigation"><button type="button" data-target="demo">Live Demo</button><button type="button" data-target="how">How It Works</button><button type="button" data-target="features">Features</button><button type="button" data-target="uses">Use Cases</button><button type="button" data-target="tips">Tips</button><button type="button" data-target="faq">FAQ</button></nav></div></header>
+<section class="hero center"><div class="wrap"><span class="eyebrow">Free online counter</span><h1>Tally Counter Example</h1><p>A tally counter example shows how tally marks turn a long count into small, readable groups. Four straight marks, then a fifth diagonal line across them — every group of five is easy to see, and the total is a quick addition instead of a recount.</p><a class="cta" href="https://www.touchcounter.com/tally-mark-counter/">Try the Tally Counter Example &rarr;</a></div></section><section id="about"><div class="wrap"><h2>About the Tally Counter Example</h2><p style="max-width:820px;margin:0 auto">Tally marks are the oldest counting method that still works everywhere: one mark per item, grouped in fives. This page shows the classic pattern with a live example — tap to add a mark, watch the groups of five form, and see the running total update. It is the same system used for votes, scores, attendance and stock counts.</p><p style="max-width:820px;margin:14px auto 0">If you need a plain, dependable place to keep that number, a <a href="https://www.touchcounter.com/tally-mark-counter/">tally counter example</a> is a practical choice for everyday counting. It does not replace your judgement \u2014 it simply holds the count steady while you focus on the task itself.</p></div></section><section id="how" class="alt"><div class="wrap"><h2>How the Tally Counter Example Works</h2><p class="sub">Four simple steps, no sign-up and nothing to install.</p><div class="steps"><div class="step"><b class="num">1</b><div><h3>Open the counter</h3><p>Open the <a href="https://www.touchcounter.com/tally-mark-counter/">tally counter example</a> on your phone, tablet or computer. The big tap area and the current count are ready at once.</p></div></div><div class="step"><b class="num">2</b><div><h3>Tap once per item</h3><p>Each tap adds exactly one to the total. Keep a steady rhythm and let the counter hold the number for you.</p></div></div><div class="step"><b class="num">3</b><div><h3>Fix mistakes at once</h3><p>Tapped twice by accident? The minus button steps back one count, so a small slip never ruins the total.</p></div></div><div class="step"><b class="num">4</b><div><h3>Read and reset</h3><p>Read the total when you finish, note it down, and reset to zero for the next round, batch or shift.</p></div></div></div></div></section><section id="demo"><div class="wrap"><h2>Live Demo: Try the Counter Now</h2><p class="sub">Tap the button below exactly as you would during a real count. Each tap adds one, minus fixes a mistake, and reset starts a fresh count.</p><div class="demo ring">
+<div class="demo-label">Current count</div>
+<div class="demo-display" id="count">0</div>
+<div class="demo-label" id="rowLabel">Tap to start counting</div>
+<div class="demo-btns">
+<button type="button" class="btn-minus" id="minusBtn">&minus; Minus</button>
+<button type="button" class="btn-plus" id="plusBtn">+ Add One</button>
+</div>
+<div class="demo-actions">
+<button type="button" id="resetBtn">Reset Counter</button>
+</div>
+<div class="demo-stats">
+<div><b id="totalCount">0</b><span>Total taps</span></div>
+<div><b id="tapRate">0</b><span>Taps per minute</span></div>
+</div>
+</div></div></section><section id="uses"><div class="wrap"><h2>Where a Tally Counter Example Earns Its Keep</h2><p class="sub">Different jobs fail in different ways. A counter adapts to each one.</p><div class="cards grid2"><div class="card"><h3>Vote counting</h3><p>Mark one tally per ballot and group in fives, so a recount takes seconds instead of minutes.</p></div>
+<div class="card"><h3>Classroom counts</h3><p>Tally hands raised, quiz answers or survey responses where everyone can see the marks grow.</p></div>
+<div class="card"><h3>Stock & inventory</h3><p>Tally items as you count them on the shelf, five at a time, without losing your place.</p></div>
+<div class="card"><h3>Sports & games</h3><p>Keep a visible tally of points, goals or rounds that players and spectators can follow.</p></div></div></div></section><section id="features" class="alt"><div class="wrap"><h2>Features That Make Counting Easy</h2><p class="sub">A good counter should disappear into your work, not demand your attention.</p><div class="cards grid2"><div class="card"><h3>One-tap counting</h3><p>Each item is a single tap. No menus to open mid-count and no small buttons to hunt for while you work.</p></div><div class="card"><h3>Big, clear display</h3><p>The number is large and easy to read at a glance, even in bright daylight or a busy room.</p></div><div class="card"><h3>Easy correction</h3><p>Double taps happen. Step back one count at a time instead of starting the whole count again.</p></div><div class="card"><h3>Works everywhere</h3><p>Use it on a phone, tablet or desktop. There is nothing to download and no account to create.</p></div><div class="card"><h3>Speed tracking</h3><p>See how fast you are counting with a live taps-per-minute rate, so you can keep a steady pace.</p></div><div class="card"><h3>Pause and resume</h3><p>Put the count down, answer the door, and return to the same number. Your place is kept safe.</p></div></div></div></section><section id="tips" class="alt"><div class="wrap"><h2>Tips for Accurate Counting Every Time</h2><p class="sub">Small habits make the difference between a trusted total and a recount.</p><div class="tips"><div class="tip">Always close each group of five with the diagonal mark — open groups are easy to miscount.</div>
+<div class="tip">Count the groups first, then the leftover marks, for a fast total.</div>
+<div class="tip">Keep groups in neat rows so a recount matches the first count.</div>
+<div class="tip">Use the live example to practise before counting for real.</div></div></div></section><section id="faq"><div class="wrap"><h2>Tally Counter Example FAQ</h2><p class="sub">Short, honest answers to the questions people ask most.</p><div class="faq"><div class="faq-item"><button type="button" class="faq-q"><span>What is a tally counter example?</span><span>+</span></button><div class="faq-a"><p>A tally counter example is a simple online tool that records one count per tap. You tap once for each item, person or event, and the tool keeps the running total so you do not have to hold it in your head.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>Do I need to install anything?</span><span>+</span></button><div class="faq-a"><p>No. The counter runs in your browser on any phone, tablet or computer. Open the page, tap, and count — there is no download and no account to create.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>What if I tap twice by mistake?</span><span>+</span></button><div class="faq-a"><p>Use the minus button to step back one count. It is a normal part of counting, not a failure, and fixing it at once keeps the rest of the count accurate.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>Can I use it for long counts?</span><span>+</span></button><div class="faq-a"><p>Yes. Break a long count into small groups and check the total at each break. The counter holds your place, so you can pause and resume without losing the number.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>Is the count saved if I close the page?</span><span>+</span></button><div class="faq-a"><p>The live demo on this page keeps the count while the page is open. For an official record, note the total down or use the full tool on TouchCounter, where session tools keep your history.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>How do I count accurately with a crowd?</span><span>+</span></button><div class="faq-a"><p>Count one clear line or entry point, tap once per person, and count in short timed sessions. Announce the total at each break so the count stays verifiable.</p></div></div>
+</div></div></section><section><div class="wrap"><div class="closing"><h2>Start Counting With Confidence</h2><p>Your next count does not need more guesswork. It needs a clear number, a simple tap, and a tool that holds the total for you.</p><a class="cta" href="https://www.touchcounter.com/tally-mark-counter/">Open the Tally Counter Example &rarr;</a><p style="margin-top:16px"><a href="https://www.touchcounter.com/tally-mark-counter/" style="color:var(--accent2)">https://www.touchcounter.com/tally-mark-counter/</a></p></div></div></section>
+<footer><p>TouchCounter &middot; Tally Counter Example &middot; Count every tap, one at a time.</p></footer>
+
+<script>
+var count=0,total=0,startTime=null;
+var countEl=document.getElementById('count'),totalEl=document.getElementById('totalCount'),rateEl=document.getElementById('tapRate'),labelEl=document.getElementById('rowLabel');
+function updateRate(){if(!startTime||total===0){rateEl.textContent='0';return;}var mins=(Date.now()-startTime)/60000;rateEl.textContent=mins>0?Math.round(total/mins):total;}
+document.getElementById('plusBtn').addEventListener('click',function(){if(!startTime)startTime=Date.now();count++;total++;countEl.textContent=count;totalEl.textContent=total;labelEl.textContent='Keep going \u2014 '+count+' counted';updateRate();});
+document.getElementById('minusBtn').addEventListener('click',function(){if(count>0){count--;countEl.textContent=count;labelEl.textContent='Stepped back one \u2014 '+count+' counted';}});
+document.getElementById('resetBtn').addEventListener('click',function(){count=0;total=0;startTime=null;countEl.textContent='0';totalEl.textContent='0';rateEl.textContent='0';labelEl.textContent='Tap to start counting';});
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.closest('.faq-item');var open=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open');i.querySelector('.faq-q span:last-child').textContent='+';});if(!open){item.classList.add('open');btn.querySelector('span:last-child').textContent='\u2212';}});});
+document.querySelectorAll('[data-target]').forEach(function(b){b.addEventListener('click',function(){var el=document.getElementById(b.getAttribute('data-target'));if(el){el.scrollIntoView({behavior:'smooth'});}});});
+</script>
+
+</body>
+</html>
